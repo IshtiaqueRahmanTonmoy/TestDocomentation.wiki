@@ -1,2 +1,2 @@
 this is first
-this is second
+this is second[first link in sidebar](sidebar_link1)
